@@ -1,0 +1,6 @@
+Mesure     Valeur  Objectif Sens  Atteint
+0         F1 macro   0.881961       0.9   >=    False
+1             AP50   0.876728       0.7   >=     True
+2  Rappel IoU 0,50   0.858726       0.8   >=     True
+3    ms validation  24.926697     100.0   <=     True
+4         Poids Mo  77.811058      50.0   <=    False
