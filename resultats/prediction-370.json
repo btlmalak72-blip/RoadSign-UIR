@@ -1,0 +1,54 @@
+{
+  "image": "00370.ppm",
+  "nombre": 4,
+  "panneaux": [
+    {
+      "xyxy": [
+        879,
+        533,
+        906,
+        554
+      ],
+      "classe": 3,
+      "libelle": "60 km/h",
+      "detection": 0.8671059012413025,
+      "classification": 0.8201712965965271
+    },
+    {
+      "xyxy": [
+        880,
+        563,
+        909,
+        598
+      ],
+      "classe": 13,
+      "libelle": "Cédez le passage",
+      "detection": 0.8360023498535156,
+      "classification": 0.999836802482605
+    },
+    {
+      "xyxy": [
+        440,
+        539,
+        468,
+        568
+      ],
+      "classe": 10,
+      "libelle": "Interdit dépasser PL",
+      "detection": 0.8062375783920288,
+      "classification": 0.9682098627090454
+    },
+    {
+      "xyxy": [
+        877,
+        538,
+        923,
+        579
+      ],
+      "classe": 9,
+      "libelle": "Dépassement interdit",
+      "detection": 0.7170354127883911,
+      "classification": 0.4696024954319
+    }
+  ]
+}

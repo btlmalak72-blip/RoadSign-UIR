@@ -44,6 +44,13 @@ Importer [01_RoadSign.ipynb](notebooks/01_RoadSign.ipynb) dans Colab et sélecti
 Les mesures de classification et de localisation portent sur des tâches distinctes. Sur les 163 panneaux de validation, 78 sont localisés et correctement classés. Le rappel conjoint atteint donc 47,85 %.
 
 [Courbes de classification](resultats/classification.png) · [Courbes de détection](resultats/detection.png) · [Tableau de recette](resultats/recette.txt) · [Comparaison des détecteurs](resultats/detecteurs.txt) · [CNN par classe](resultats/cnn.txt) · [MobileNet par classe](resultats/mobilenet.txt)
+
+## Soutenance
+
+[PowerPoint de 15 minutes avec notes orales](docs/RoadSign_UIR.pptx) · [Démonstration hors ligne](docs/Scene370.html) · [JSON de la scène 370](resultats/prediction-370.json)
+
+Télécharger le fichier HTML et l’ouvrir dans un navigateur. Il montre une sortie de validation enregistrée, sans exécuter les modèles. Pour analyser une nouvelle photo, utiliser la démo Colab avec les poids.
+
 ## Dossier de remise
 
 - [Note de cadrage, 2 pages](docs/Cadrage.pdf) et [dossier de conception, 4 pages](docs/Conception.pdf), reconstitués à partir du travail réalisé.
