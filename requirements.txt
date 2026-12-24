@@ -1,11 +1,11 @@
 # Bibliothèques Python du projet. Le montage Drive et les téléchargements nécessitent Colab.
 # Versions observées sur Tesla T4 : torch 2.14.1+cu130 et torchvision 0.29.1+cu130.
 # Conserver le couple torch / torchvision fourni par Colab.
-torch
-torchvision
+torch==2.14.1
+torchvision==0.29.1
 numpy
 pandas
-matplotlib
+matplotlib==3.10.0
 scikit-learn
 opencv-python
 Pillow

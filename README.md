@@ -44,3 +44,20 @@ Importer [01_RoadSign.ipynb](notebooks/01_RoadSign.ipynb) dans Colab et sélecti
 Les mesures de classification et de localisation portent sur des tâches distinctes. Sur les 163 panneaux de validation, 78 sont localisés et correctement classés. Le rappel conjoint atteint donc 47,85 %.
 
 [Courbes de classification](resultats/classification.png) · [Courbes de détection](resultats/detection.png) · [Tableau de recette](resultats/recette.txt) · [Comparaison des détecteurs](resultats/detecteurs.txt) · [CNN par classe](resultats/cnn.txt) · [MobileNet par classe](resultats/mobilenet.txt)
+## Dossier de remise
+
+- [Note de cadrage, 2 pages](docs/Cadrage.pdf) et [dossier de conception, 4 pages](docs/Conception.pdf), reconstitués à partir du travail réalisé.
+- [Tableau de conformité EF1 à ENF6](docs/Conformite.md). Les sections citées correspondent au notebook exécuté.
+- [Effectifs par classe](resultats/effectifs.csv) extraits de la sortie de la section 4. Le [découpage GTSDB avant audit](resultats/detection.json) a été recalculé avec le code de la section 7 et la graine 42. Ces fichiers ne remplacent pas les partitions originales après contrôle.
+
+### Refaire une expérience sans réutiliser le test
+
+Les poids originaux et le fichier machine.json ne sont pas dans ce dépôt. Les résultats enregistrés restent consultables sans GPU. Pour une nouvelle exécution, créer une copie Colab du notebook et remplacer Final_v2 par une version inédite, par exemple Reproduction_01. Garder FINAL=False. Suivre les sections 1 à 29 en mode COMPLET. Ne pas modifier les sorties publiées. Les nouveaux poids et scores peuvent différer.
+
+Dans la démo, remplacer Final_v2 par le même nom. Vérifier que base.pt et faster.pt proviennent de cette exécution. Dans le script d’export, adapter aussi le chemin source. Décompresser ensuite l’archive dans un dossier COMPLET puis exécuter depuis la racine du dépôt
+
+```bash
+python scripts/verifier.py COMPLET
+```
+
+Le contrôle vérifie la présence de fichiers et la partition GTSDB. Pour valider la démo, analyser une scène de validation, vérifier la correspondance des boîtes avec le JSON et télécharger les deux sorties. Désactiver l’aide aux triangles pour la comparaison. Conserver les archives Drive hors du dépôt. Vérifier les chemins privés et les éventuels identifiants dans les journaux avant tout partage.
